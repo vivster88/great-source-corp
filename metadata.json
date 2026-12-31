@@ -1,0 +1,6 @@
+{
+  "name": "Greatsource Corporation",
+  "description": "Greatsource Corporation (GSC) — Ethical debt solutions, extra-judicial and legal debt recovery, and accounts receivable management in Makati City, Philippines. Member of PACAI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
